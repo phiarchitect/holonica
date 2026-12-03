@@ -1,0 +1,311 @@
+{
+  "schema": "photon.card.v1",
+  "site": {
+    "org": "phiarchitect",
+    "org_name": "phi ARCHITECT",
+    "repo": "holonica",
+    "repo_name": "holonica",
+    "title": "Holonica",
+    "base_url": "https://phiarchitect.github.io/holonica",
+    "github_url": "https://github.com/phiarchitect/holonica",
+    "emblem": "https://phiarchitect.github.io/holonica/_static/logo.png"
+  },
+  "cards": {
+    "about/index": {
+      "id": "about/index",
+      "docname": "about/index",
+      "type": "article",
+      "title": "About",
+      "url": "https://phiarchitect.github.io/holonica/about/",
+      "kicker": "phi ARCHITECT • holonica",
+      "description": "Buildings have quietly been growing organs for more than a century: plumbing loops, conditioned air, power spines, and sensor networks. Yet conventional construction still draws static boxes first and stuffs mechanical systems into…",
+      "description_source": "fallback",
+      "emblem": "https://phiarchitect.github.io/holonica/_static/logo.png",
+      "image_alt": "About"
+    },
+    "anatomy/index": {
+      "id": "anatomy/index",
+      "docname": "anatomy/index",
+      "type": "article",
+      "title": "The Seven Organ Systems",
+      "url": "https://phiarchitect.github.io/holonica/anatomy/",
+      "kicker": "phi ARCHITECT • holonica",
+      "description": "Instead of dividing a building into disconnected trade silos, holonica decomposes every living architectural organism into seven coupled physiological systems that unfold together from one geometric seed:",
+      "description_source": "fallback",
+      "emblem": "https://phiarchitect.github.io/holonica/_static/logo.png",
+      "image_alt": "The Seven Organ Systems"
+    },
+    "changelog": {
+      "id": "changelog",
+      "docname": "changelog",
+      "type": "article",
+      "title": "Changelog",
+      "url": "https://phiarchitect.github.io/holonica/changelog.html",
+      "kicker": "phi ARCHITECT • holonica",
+      "description": "Initialized phiarchitect/holonica as the speculative living-architecture sibling to phiarchitect/fabrica.",
+      "description_source": "fallback",
+      "emblem": "https://phiarchitect.github.io/holonica/_static/logo.png",
+      "image_alt": "Changelog"
+    },
+    "connect": {
+      "id": "connect",
+      "docname": "connect",
+      "type": "article",
+      "title": "Connect",
+      "url": "https://phiarchitect.github.io/holonica/connect.html",
+      "kicker": "phi ARCHITECT • holonica",
+      "description": "Join the discussion, report issues, or contribute via GitHub:",
+      "description_source": "fallback",
+      "emblem": "https://phiarchitect.github.io/holonica/_static/logo.png",
+      "image_alt": "Connect"
+    },
+    "demos/demo": {
+      "id": "demos/demo",
+      "docname": "demos/demo",
+      "type": "article",
+      "title": "Demo",
+      "url": "https://phiarchitect.github.io/holonica/demos/demo.html",
+      "kicker": "phi ARCHITECT • holonica",
+      "description_source": "empty",
+      "emblem": "https://phiarchitect.github.io/holonica/_static/logo.png",
+      "image_alt": "Demo"
+    },
+    "demos/index": {
+      "id": "demos/index",
+      "docname": "demos/index",
+      "type": "article",
+      "title": "Demos",
+      "url": "https://phiarchitect.github.io/holonica/demos/",
+      "kicker": "phi ARCHITECT • holonica",
+      "description": "Executable demonstration scripts in demos/:",
+      "description_source": "fallback",
+      "emblem": "https://phiarchitect.github.io/holonica/_static/logo.png",
+      "image_alt": "Demos"
+    },
+    "glossary": {
+      "id": "glossary",
+      "docname": "glossary",
+      "type": "article",
+      "title": "Glossary",
+      "url": "https://phiarchitect.github.io/holonica/glossary.html",
+      "kicker": "phi ARCHITECT • holonica",
+      "description": "The guiding thesis of holonica: a building is an artificial living body engineered to maintain a steady, supportive internal environment for the human bodies inhabiting it.",
+      "description_source": "fallback",
+      "emblem": "https://phiarchitect.github.io/holonica/_static/logo.png",
+      "image_alt": "Glossary"
+    },
+    "index": {
+      "id": "index",
+      "docname": "index",
+      "type": "project",
+      "title": "Holonica",
+      "url": "https://phiarchitect.github.io/holonica/",
+      "kicker": "phi ARCHITECT • holonica",
+      "description": "Holonica is the experimental, speculative living-architecture laboratory of phi ARCHITECT — exploring buildings as homeostatic organisms (“bodies living in bodies”) unfolded algorithmically from straightedge-and-compass geometric seeds.",
+      "description_source": "fallback",
+      "emblem": "https://phiarchitect.github.io/holonica/_static/logo.png",
+      "image_alt": "Holonica"
+    },
+    "language/index": {
+      "id": "language/index",
+      "docname": "language/index",
+      "type": "article",
+      "title": "Building the Architectural Language",
+      "url": "https://phiarchitect.github.io/holonica/language/",
+      "kicker": "phi ARCHITECT • holonica",
+      "description": "phiarchitect/holonica serves as the theoretical anchor for new design and analysis projects under phi ARCHITECT. In Augmenting Human Intellect (1962), Douglas Engelbart argued that our conceptual vocabulary co-evolves directly with our…",
+      "description_source": "fallback",
+      "emblem": "https://phiarchitect.github.io/holonica/_static/logo.png",
+      "image_alt": "Building the Architectural Language"
+    },
+    "log/26.337-000000/index": {
+      "id": "log/26.337-000000/index",
+      "docname": "log/26.337-000000/index",
+      "type": "log",
+      "title": "Initialize Holonica & Twin Split",
+      "url": "https://phiarchitect.github.io/holonica/log/26.337-000000/",
+      "kicker": "phi ARCHITECT • holonica",
+      "description": "Established phiarchitect/holonica as the experimental, speculative living-architecture sibling to phiarchitect/fabrica under phi ARCHITECT.",
+      "description_source": "fallback",
+      "emblem": "https://phiarchitect.github.io/holonica/_static/logo.png",
+      "image_alt": "Initialize Holonica & Twin Split",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.337-000000",
+        "tags": [
+          "init",
+          "holonica",
+          "living-architecture"
+        ],
+        "categories": [
+          "initialization"
+        ]
+      }
+    },
+    "log/26.337-112700/index": {
+      "id": "log/26.337-112700/index",
+      "docname": "log/26.337-112700/index",
+      "type": "log",
+      "title": "Arthur Koestler & the Janus-Faced Holon: Why Architecture Needs Life",
+      "url": "https://phiarchitect.github.io/holonica/log/26.337-112700/",
+      "kicker": "phi ARCHITECT • holonica",
+      "description": "Why Arthur Koestler’s concept of the Janus-faced holon, Open Hierarchical Systems, fixed canons with flexible strategies, and Herbert Simon’s watchmaker parable form the philosophical and architectural spine of Holonica.",
+      "description_source": "meta",
+      "emblem": "https://phiarchitect.github.io/holonica/_static/logo.png",
+      "image_alt": "Arthur Koestler & the Janus-Faced Holon: Why Architecture Needs Life",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.337-112700",
+        "tags": [
+          "arthur-koestler",
+          "holon",
+          "holarchy",
+          "janus-effect",
+          "living-architecture",
+          "morphogenesis"
+        ],
+        "categories": [
+          "foundations",
+          "systems-theory"
+        ]
+      },
+      "labels": [
+        "koestler-holon-foundations"
+      ]
+    },
+    "log/index": {
+      "id": "log/index",
+      "docname": "log/index",
+      "type": "article",
+      "title": "Log",
+      "url": "https://phiarchitect.github.io/holonica/log/",
+      "kicker": "phi ARCHITECT • holonica",
+      "description": "Chronological development and research log for phiarchitect.holonica.",
+      "description_source": "fallback",
+      "emblem": "https://phiarchitect.github.io/holonica/_static/logo.png",
+      "image_alt": "Log"
+    },
+    "modules/api/src/phiarchitect/holonica/__main__/index": {
+      "id": "modules/api/src/phiarchitect/holonica/__main__/index",
+      "docname": "modules/api/src/phiarchitect/holonica/__main__/index",
+      "type": "article",
+      "title": "src.phiarchitect.holonica.__main__",
+      "url": "https://phiarchitect.github.io/holonica/modules/api/src/phiarchitect/holonica/__main__/",
+      "kicker": "phi ARCHITECT • holonica",
+      "description": "Package entry point for python -m phiarchitect.holonica.",
+      "description_source": "fallback",
+      "emblem": "https://phiarchitect.github.io/holonica/_static/logo.png",
+      "image_alt": "src.phiarchitect.holonica.__main__"
+    },
+    "modules/api/src/phiarchitect/holonica/anatomy/index": {
+      "id": "modules/api/src/phiarchitect/holonica/anatomy/index",
+      "docname": "modules/api/src/phiarchitect/holonica/anatomy/index",
+      "type": "article",
+      "title": "src.phiarchitect.holonica.anatomy",
+      "url": "https://phiarchitect.github.io/holonica/modules/api/src/phiarchitect/holonica/anatomy/",
+      "kicker": "phi ARCHITECT • holonica",
+      "description": "Physiological organ-system taxonomy for living architecture (“bodies living in bodies”).",
+      "description_source": "fallback",
+      "emblem": "https://phiarchitect.github.io/holonica/_static/logo.png",
+      "image_alt": "src.phiarchitect.holonica.anatomy"
+    },
+    "modules/api/src/phiarchitect/holonica/app/index": {
+      "id": "modules/api/src/phiarchitect/holonica/app/index",
+      "docname": "modules/api/src/phiarchitect/holonica/app/index",
+      "type": "article",
+      "title": "src.phiarchitect.holonica.app",
+      "url": "https://phiarchitect.github.io/holonica/modules/api/src/phiarchitect/holonica/app/",
+      "kicker": "phi ARCHITECT • holonica",
+      "description": "Command-line interface for phiarchitect.holonica.",
+      "description_source": "fallback",
+      "emblem": "https://phiarchitect.github.io/holonica/_static/logo.png",
+      "image_alt": "src.phiarchitect.holonica.app"
+    },
+    "modules/api/src/phiarchitect/holonica/holon/index": {
+      "id": "modules/api/src/phiarchitect/holonica/holon/index",
+      "docname": "modules/api/src/phiarchitect/holonica/holon/index",
+      "type": "article",
+      "title": "src.phiarchitect.holonica.holon",
+      "url": "https://phiarchitect.github.io/holonica/modules/api/src/phiarchitect/holonica/holon/",
+      "kicker": "phi ARCHITECT • holonica",
+      "description": "Holarchic architectural composition with exact rational geometric anchors and flow ports.",
+      "description_source": "fallback",
+      "emblem": "https://phiarchitect.github.io/holonica/_static/logo.png",
+      "image_alt": "src.phiarchitect.holonica.holon"
+    },
+    "modules/api/src/phiarchitect/holonica/index": {
+      "id": "modules/api/src/phiarchitect/holonica/index",
+      "docname": "modules/api/src/phiarchitect/holonica/index",
+      "type": "article",
+      "title": "src.phiarchitect.holonica",
+      "url": "https://phiarchitect.github.io/holonica/modules/api/src/phiarchitect/holonica/",
+      "kicker": "phi ARCHITECT • holonica",
+      "description": "Public package interface for phiarchitect.holonica.",
+      "description_source": "fallback",
+      "emblem": "https://phiarchitect.github.io/holonica/_static/logo.png",
+      "image_alt": "src.phiarchitect.holonica"
+    },
+    "modules/api/src/phiarchitect/holonica/lexicon/index": {
+      "id": "modules/api/src/phiarchitect/holonica/lexicon/index",
+      "docname": "modules/api/src/phiarchitect/holonica/lexicon/index",
+      "type": "article",
+      "title": "src.phiarchitect.holonica.lexicon",
+      "url": "https://phiarchitect.github.io/holonica/modules/api/src/phiarchitect/holonica/lexicon/",
+      "kicker": "phi ARCHITECT • holonica",
+      "description": "Evolving architectural lexicon translating drafting silos into living systems language.",
+      "description_source": "fallback",
+      "emblem": "https://phiarchitect.github.io/holonica/_static/logo.png",
+      "image_alt": "src.phiarchitect.holonica.lexicon"
+    },
+    "modules/api/src/phiarchitect/holonica/unfold/index": {
+      "id": "modules/api/src/phiarchitect/holonica/unfold/index",
+      "docname": "modules/api/src/phiarchitect/holonica/unfold/index",
+      "type": "article",
+      "title": "src.phiarchitect.holonica.unfold",
+      "url": "https://phiarchitect.github.io/holonica/modules/api/src/phiarchitect/holonica/unfold/",
+      "kicker": "phi ARCHITECT • holonica",
+      "description": "Straightedge-and-compass exact-rational algorithmic unfolding for seed organisms.",
+      "description_source": "fallback",
+      "emblem": "https://phiarchitect.github.io/holonica/_static/logo.png",
+      "image_alt": "src.phiarchitect.holonica.unfold"
+    },
+    "modules/index": {
+      "id": "modules/index",
+      "docname": "modules/index",
+      "type": "article",
+      "title": "Modules",
+      "url": "https://phiarchitect.github.io/holonica/modules/",
+      "kicker": "phi ARCHITECT • holonica",
+      "description": "API summary for phiarchitect.holonica:",
+      "description_source": "fallback",
+      "emblem": "https://phiarchitect.github.io/holonica/_static/logo.png",
+      "image_alt": "Modules"
+    },
+    "todos/index": {
+      "id": "todos/index",
+      "docname": "todos/index",
+      "type": "article",
+      "title": "Todos",
+      "url": "https://phiarchitect.github.io/holonica/todos/",
+      "kicker": "phi ARCHITECT • holonica",
+      "description_source": "empty",
+      "emblem": "https://phiarchitect.github.io/holonica/_static/logo.png",
+      "image_alt": "Todos"
+    },
+    "usage/index": {
+      "id": "usage/index",
+      "docname": "usage/index",
+      "type": "article",
+      "title": "Usage",
+      "url": "https://phiarchitect.github.io/holonica/usage/",
+      "kicker": "phi ARCHITECT • holonica",
+      "description": "Explore the seven-organ atlas, unfold an exact-rational hillside seed organism, or audit its physiological completeness and gravity drainage invariants on Python 3.13:",
+      "description_source": "fallback",
+      "emblem": "https://phiarchitect.github.io/holonica/_static/logo.png",
+      "image_alt": "Usage"
+    }
+  },
+  "labels": {
+    "koestler-holon-foundations": "log/26.337-112700/index"
+  }
+}

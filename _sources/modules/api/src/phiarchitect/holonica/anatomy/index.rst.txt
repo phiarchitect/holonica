@@ -1,0 +1,167 @@
+src.phiarchitect.holonica.anatomy
+=================================
+
+.. py:module:: src.phiarchitect.holonica.anatomy
+
+.. autoapi-nested-parse::
+
+   Physiological organ-system taxonomy for living architecture ("bodies living in bodies").
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.phiarchitect.holonica.anatomy.DEFAULT_HABITAT_ENVELOPE
+   src.phiarchitect.holonica.anatomy.ORGAN_ATLAS
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   src.phiarchitect.holonica.anatomy.OrganSystem
+   src.phiarchitect.holonica.anatomy.OrganSpec
+   src.phiarchitect.holonica.anatomy.HomeostaticEnvelope
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.phiarchitect.holonica.anatomy.get_organ
+
+
+Module Contents
+---------------
+
+.. py:class:: OrganSystem
+
+   Bases: :py:obj:`enum.StrEnum`
+
+
+   Seven coupled physiological organ systems of a homeostatic building organism.
+
+
+   .. py:attribute:: SKELETON
+      :value: 'skeleton'
+
+
+
+   .. py:attribute:: SKIN
+      :value: 'skin'
+
+
+
+   .. py:attribute:: LUNGS
+      :value: 'lungs'
+
+
+
+   .. py:attribute:: VESSELS
+      :value: 'vessels'
+
+
+
+   .. py:attribute:: METABOLISM
+      :value: 'metabolism'
+
+
+
+   .. py:attribute:: NERVOUS
+      :value: 'nervous'
+
+
+
+   .. py:attribute:: CAVITIES
+      :value: 'cavities'
+
+
+
+.. py:class:: OrganSpec
+
+   Canonical specification of an architectural organ system.
+
+   :ivar system: Enumerated :class:`OrganSystem` key.
+   :ivar biological_analogue: Living-body physiological counterpart.
+   :ivar architectural_role: Primary building function fulfilled by this system.
+   :ivar primary_medium: Physical quantity or flow governed (load, heat, air, fluid, signal, life).
+   :ivar invariants: Topological and geometric laws that must remain unbroken during unfolding.
+
+
+
+   .. py:attribute:: system
+      :type:  OrganSystem
+
+
+   .. py:attribute:: biological_analogue
+      :type:  str
+
+
+   .. py:attribute:: architectural_role
+      :type:  str
+
+
+   .. py:attribute:: primary_medium
+      :type:  str
+
+
+   .. py:attribute:: invariants
+      :type:  tuple[str, ...]
+
+
+.. py:class:: HomeostaticEnvelope
+
+   Internal environmental band maintained by a building body for an inhabitant body.
+
+   :ivar temp_c_min: Minimum comfortable operative air temperature in degrees Celsius.
+   :ivar temp_c_max: Maximum comfortable operative air temperature in degrees Celsius.
+   :ivar max_co2_ppm: Upper carbon-dioxide ceiling in parts per million for fresh-air homeostasis.
+   :ivar rh_percent_min: Minimum relative humidity percentage.
+   :ivar rh_percent_max: Maximum relative humidity percentage.
+   :ivar min_daylight_factor_percent: Minimum exact rational daylight factor in primary cavities.
+
+
+
+   .. py:attribute:: temp_c_min
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: temp_c_max
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: max_co2_ppm
+      :type:  int
+
+
+   .. py:attribute:: rh_percent_min
+      :type:  int
+
+
+   .. py:attribute:: rh_percent_max
+      :type:  int
+
+
+   .. py:attribute:: min_daylight_factor_percent
+      :type:  fractions.Fraction
+
+
+.. py:data:: DEFAULT_HABITAT_ENVELOPE
+
+.. py:data:: ORGAN_ATLAS
+   :type:  dict[OrganSystem, OrganSpec]
+
+.. py:function:: get_organ(system: OrganSystem | str) -> OrganSpec
+
+   Retrieve the canonical :class:`OrganSpec` for a physiological system.
+
+   :param system: An :class:`OrganSystem` member or its lowercase string slug.
+
+   :returns: Matching :class:`OrganSpec` entry from :data:`ORGAN_ATLAS`.
+
+

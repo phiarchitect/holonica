@@ -2,7 +2,7 @@
 
 .. container:: author-overline
 
-   phi ARCHITECT • experimental living architecture
+   phi ARCHITECT • theoretical anchor for living architecture
 
 ========
 Holonica
@@ -13,10 +13,11 @@ Holonica
 Core Pillars
 ------------
 
+- **The Theoretical Anchor** (:doc:`language/index`) — Builds the shared conceptual language for AI-augmented living architecture, synthesizing Koestler's holons, Engelbart's Neo-Whorfian evolution, and lessons distilled from new design and analysis projects.
 - **Bodies Living in Bodies** (:doc:`anatomy/index`) — Seven physiological organ systems organized around homeostasis: maintaining a steady, breathable, luminous interior environment for another living body.
 - **Holarchic Composition** — Every architectural unit is a ``Holon``: simultaneously an autonomous self-regulating whole and a composable part exchanging matter, energy, and telemetry across typed ``FlowPort`` boundaries.
 - **Straightedge-and-Compass Unfolding** — Exact rational and symbolic geometric seeds (connecting to ``geometor``) unfold structural ribs, thermal membranes, fluid slopes, and living cavities together — never retrofitting MEP into dead boxes.
-- **The Graduation Bridge** — Paired with grounded sibling `phiarchitect/fabrica <https://github.com/phiarchitect/fabrica>`_: explore radically from first principles here, and graduate proven systems into buildable craft there.
+- **Twin-Anchor Synthesis** — Paired with instrumental anchor `phiarchitect/fabrica <https://github.com/phiarchitect/fabrica>`_: explore radically from first principles and refine vocabulary here in ``holonica``, and graduate proven methods into real-world craft in ``fabrica``.
 
 .. toctree::
    :hidden:
@@ -24,6 +25,7 @@ Core Pillars
 
    about/index
    anatomy/index
+   language/index
    usage/index
    demos/index
    log/index

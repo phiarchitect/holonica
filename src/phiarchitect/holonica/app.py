@@ -8,6 +8,7 @@ from collections.abc import Sequence
 from fractions import Fraction
 
 from .anatomy import ORGAN_ATLAS, OrganSystem
+from .lexicon import LIVING_LEXICON
 from .unfold import unfold_hillside_organism
 
 __all__ = [
@@ -26,15 +27,16 @@ def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="holonica",
         description=(
-            "Experimental living architecture — bodies living in bodies, homeostatic "
-            "organ systems, holarchic composition, and straightedge-and-compass unfolding."
+            "Theoretical anchor for experimental living architecture — bodies living in "
+            "bodies, homeostatic organ systems, holarchic composition, evolving language, "
+            "and straightedge-and-compass unfolding."
         ),
     )
     parser.add_argument(
         "command",
         nargs="?",
         default="atlas",
-        choices=("atlas", "seed", "audit"),
+        choices=("atlas", "seed", "audit", "lexicon"),
         help="Inspection command to run (default: atlas).",
     )
     parser.add_argument(
@@ -83,6 +85,27 @@ def run(argv: Sequence[str] | None = None) -> int:
         else:
             for item in payload:
                 print(f"{item['system']:12s}  {item['analogue']} — {item['role']}")
+        return 0
+
+    if args.command == "lexicon":
+        payload = [
+            {
+                "term": entry.term,
+                "replaces": entry.replaces_drafting_term,
+                "lineage": entry.lineage,
+                "stage": entry.stage.value,
+                "definition": entry.definition,
+            }
+            for entry in LIVING_LEXICON
+        ]
+        if args.as_json:
+            print(json.dumps(payload, indent=2))
+        else:
+            for entry in LIVING_LEXICON:
+                print(
+                    f"{entry.term:16s}  <- {entry.replaces_drafting_term} "
+                    f"[{entry.stage.value}]"
+                )
         return 0
 
     organism = unfold_hillside_organism(

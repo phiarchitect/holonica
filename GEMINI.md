@@ -1,15 +1,15 @@
 # phi ARCHITECT • `holonica` (`phiarchitect/holonica`)
 
-Experimental, speculative, sci-fi-inflected **living architecture** — *"bodies living in bodies,"* homeostatic organ systems, holarchic composition, and straightedge-and-compass algorithmic unfolding.
+**Theoretical Anchor** for experimental, speculative, sci-fi-inflected **living architecture** — building the conceptual language of *"bodies living in bodies,"* homeostatic organ systems, Koestlerian holarchic composition, and straightedge-and-compass algorithmic unfolding.
 
 ---
 
-## 1. Repository Identity & Sibling Split
+## 1. Repository Identity & Twin-Anchor Role
 
 - **Organization**: `phiarchitect` (`phi ARCHITECT`)
 - **Package**: `phiarchitect.holonica` (`src/phiarchitect/holonica/`)
-- **Archetype**: `code` (Speculative living-architecture laboratory + exact-rational compositional engine)
-- **Sibling Venture**: [`phiarchitect/fabrica`](file:///home/phi/PROJECTS/phiarchitect/fabrica/GEMINI.md) — grounded, buildable AI architecture integrated into today's standard construction trades, codes, IngeTrazo BIM/IFC, and FreeCAD fabrication.
+- **Anchor Role**: **Theoretical Anchor** — captures first-principles architectural theory, systems ontology, geometric unfolding canons, and the evolving living-architecture lexicon distilled across design and analysis projects.
+- **Instrumental Anchor Sibling**: [`phiarchitect/fabrica`](file:///home/phi/PROJECTS/phiarchitect/fabrica/GEMINI.md) — grounded, buildable AI architecture capturing real-world processes, lessons learned, trades, codes, IngeTrazo BIM/IFC, and FreeCAD fabrication.
 - **Scope Boundary**: `holonica` is intentionally **free from conventional construction constraints** (standard lumber, sheet-metal ductwork, siloed CSI trades) so we can explore architectural organisms from first principles — physics, homeostasis, morphogenesis, and exact geometry. Mature ideas proven here graduate into `fabrica` over time.
 
 ---
@@ -18,9 +18,10 @@ Experimental, speculative, sci-fi-inflected **living architecture** — *"bodies
 
 - `src/phiarchitect/holonica/anatomy.py` — Canonical seven-organ physiological taxonomy (`OrganSystem`: `SKELETON`, `SKIN`, `LUNGS`, `VESSELS`, `METABOLISM`, `NERVOUS`, `CAVITIES`), `OrganSpec`, `HomeostaticEnvelope`, and `ORGAN_ATLAS`.
 - `src/phiarchitect/holonica/holon.py` — Holarchic whole-part compositional engine (`Holon`, `GeometricAnchor`, `FlowPort`, `FlowDirection`), organ completeness checks, and exact-rational gravity drainage validation.
+- `src/phiarchitect/holonica/lexicon.py` — Evolving living-architecture lexicon (`LIVING_LEXICON`, `LexiconEntry`, `GraduationStage`) mapping conventional drafting terms to holonic concepts and tracking Graduation Bridge maturity.
 - `src/phiarchitect/holonica/unfold.py` — Straightedge-and-compass exact-rational seed unfolding (`unfold_hillside_organism`) anchored at Working Point `WP0`.
-- `src/phiarchitect/holonica/app.py` — `holonica` CLI (`atlas`, `seed`, `audit`, `--json`).
-- `docsrc/` — Sphinx Foundation documentation site, physiological anatomy atlas (`docsrc/anatomy/`), glossary, demos, and project log.
+- `src/phiarchitect/holonica/app.py` — `holonica` CLI (`atlas`, `seed`, `audit`, `lexicon`, `--json`).
+- `docsrc/` — Sphinx Foundation documentation site, physiological anatomy atlas (`docsrc/anatomy/`), architectural language ledger (`docsrc/language/`), glossary, demos, and project log.
 - `demos/demo.py` — Unfolds the canonical 7-organ autonomous hillside seed organism and audits its physiological completeness and gravity flows.
 
 ---

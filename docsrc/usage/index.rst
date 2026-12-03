@@ -10,6 +10,7 @@ Explore the seven-organ atlas, unfold an exact-rational hillside seed organism, 
 .. code-block:: bash
 
    PYTHONPATH=src python3 -m phiarchitect.holonica atlas
+   PYTHONPATH=src python3 -m phiarchitect.holonica lexicon
    PYTHONPATH=src python3 -m phiarchitect.holonica seed --radius 15/2 --slope 1/4
    PYTHONPATH=src python3 -m phiarchitect.holonica audit --json
    PYTHONPATH=src python3 demos/demo.py

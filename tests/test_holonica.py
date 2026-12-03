@@ -9,11 +9,14 @@ import pytest
 
 import phiarchitect.holonica as pkg
 from phiarchitect.holonica import (
+    LIVING_LEXICON,
     ORGAN_ATLAS,
     FlowDirection,
     FlowPort,
+    GraduationStage,
     Holon,
     OrganSystem,
+    entries_by_stage,
     get_organ,
     unfold_hillside_organism,
 )
@@ -90,3 +93,11 @@ def test_cli_atlas_seed_and_audit(capsys: pytest.CaptureFixture[str]) -> None:
     assert pkg.run(["audit", "--json"]) == 0
     audit = json.loads(capsys.readouterr().out)
     assert audit["is_homeostatic_whole"] is True
+
+    assert pkg.run(["lexicon", "--json"]) == 0
+    lexicon = json.loads(capsys.readouterr().out)
+    assert len(lexicon) == len(LIVING_LEXICON)
+    assert any(
+        entry.term == "Regulating Seed"
+        for entry in entries_by_stage(GraduationStage.GRADUATED_TO_FABRICA)
+    )

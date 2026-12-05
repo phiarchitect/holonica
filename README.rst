@@ -1,3 +1,8 @@
+.. image:: docsrc/_static/medallion.svg
+   :alt: Holonica — Seven-Holon Living Architecture Medallion
+   :width: 128px
+   :align: right
+
 phi ARCHITECT • holonica
 ========================
 

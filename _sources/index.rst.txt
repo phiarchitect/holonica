@@ -1,4 +1,11 @@
 :site_title: Holonica
+:type: project
+:kinds: Architecture
+:topics: Living Architecture, Holons, Systems
+:github_url: https://github.com/phiarchitect/holonica
+:card_image: _static/medallion.svg
+:subtitle: Theoretical anchor for experimental living architecture — bodies living in bodies
+:description: Experimental living-architecture laboratory of phi ARCHITECT exploring buildings as homeostatic holonic organisms unfolded from straightedge-and-compass geometric seeds.
 
 .. container:: author-overline
 

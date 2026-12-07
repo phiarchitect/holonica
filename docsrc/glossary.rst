@@ -1,5 +1,7 @@
 :navigation: footer
-:order: 10
+:order: 30
+:nav_title: Glossary
+:excerpt: Living-architecture glossary defining holons, holarchies, flow ports, homeostasis, morphogenetic unfolding, and the Graduation Bridge.
 
 ========
 Glossary

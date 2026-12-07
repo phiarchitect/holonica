@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="640" height="400" class="euclid-graphic holonica-plate" role="img" aria-label="Holonica Five Python Modules">
+  <style>
+    .holonica-plate {
+      --pl-bg: #0d1017; --pl-fg: #eef2f7;
+      --pl-det: #8e9db2; --pl-scaf: #334155; --pl-gold: #d4af37;
+    }
+    @media (prefers-color-scheme: light) {
+      .holonica-plate {
+        --pl-bg: #f8f5ee; --pl-fg: #181c24;
+        --pl-det: #556173; --pl-scaf: #cbd5e1; --pl-gold: #b07f10;
+      }
+    }
+    body.light-mode .holonica-plate {
+      --pl-bg: #f8f5ee; --pl-fg: #181c24;
+      --pl-det: #556173; --pl-scaf: #cbd5e1; --pl-gold: #b07f10;
+    }
+  </style>
+  <rect width="320" height="200" fill="var(--pl-bg, #0d1017)"/>
+  <g class="layer-scaffold" stroke="var(--pl-scaf, #334155)" stroke-width="0.65" stroke-linecap="round" fill="none" opacity="0.55">
+    <circle cx="160.00" cy="100.00" r="82.00" fill="none"/>
+    <circle cx="160.00" cy="100.00" r="44.00" fill="none"/>
+    <line x1="16.00" y1="100.00" x2="304.00" y2="100.00"/>
+    <line x1="160.00" y1="16.00" x2="160.00" y2="184.00"/>
+  </g>
+  <g class="layer-detail" stroke="var(--pl-det, #8e9db2)" stroke-width="1.05" stroke-linecap="round" fill="none" opacity="0.85">
+    <line x1="12.00" y1="12.00" x2="308.00" y2="12.00"/>
+    <line x1="308.00" y1="12.00" x2="308.00" y2="188.00"/>
+    <line x1="308.00" y1="188.00" x2="12.00" y2="188.00"/>
+    <line x1="12.00" y1="188.00" x2="12.00" y2="12.00"/>
+    <line x1="160.00" y1="80.00" x2="160.00" y2="42.00"/>
+    <line x1="179.02" y1="93.82" x2="215.16" y2="82.08"/>
+    <line x1="171.76" y1="116.18" x2="194.09" y2="146.92"/>
+    <line x1="148.24" y1="116.18" x2="125.91" y2="146.92"/>
+    <line x1="140.98" y1="93.82" x2="104.84" y2="82.08"/>
+  </g>
+  <g class="layer-golden" stroke="var(--pl-gold, #d4af37)" stroke-width="1.45" stroke-linecap="round" fill="none" opacity="0.96">
+    <circle cx="160.00" cy="100.00" r="58.00" fill="none"/>
+    <circle cx="160.00" cy="100.00" r="4.00" fill="none"/>
+    <circle cx="160.00" cy="100.00" r="1.80" fill="var(--pl-gold, #d4af37)"/>
+    <circle cx="160.00" cy="42.00" r="2.80" fill="none"/>
+    <circle cx="160.00" cy="42.00" r="1.26" fill="var(--pl-gold, #d4af37)"/>
+    <circle cx="215.16" cy="82.08" r="2.80" fill="none"/>
+    <circle cx="215.16" cy="82.08" r="1.26" fill="var(--pl-gold, #d4af37)"/>
+    <circle cx="194.09" cy="146.92" r="2.80" fill="none"/>
+    <circle cx="194.09" cy="146.92" r="1.26" fill="var(--pl-gold, #d4af37)"/>
+    <circle cx="125.91" cy="146.92" r="2.80" fill="none"/>
+    <circle cx="125.91" cy="146.92" r="1.26" fill="var(--pl-gold, #d4af37)"/>
+    <circle cx="104.84" cy="82.08" r="2.80" fill="none"/>
+    <circle cx="104.84" cy="82.08" r="1.26" fill="var(--pl-gold, #d4af37)"/>
+  </g>
+  <g class="layer-primary" stroke="var(--pl-fg, #eef2f7)" stroke-width="1.9" stroke-linecap="round" fill="none" opacity="1.0">
+    <circle cx="160.00" cy="100.00" r="20.00" fill="none"/>
+    <circle cx="160.00" cy="42.00" r="13.00" fill="none"/>
+    <circle cx="215.16" cy="82.08" r="13.00" fill="none"/>
+    <circle cx="194.09" cy="146.92" r="13.00" fill="none"/>
+    <circle cx="125.91" cy="146.92" r="13.00" fill="none"/>
+    <circle cx="104.84" cy="82.08" r="13.00" fill="none"/>
+  </g>
+</svg>

@@ -1,3 +1,3 @@
-**Holonica** is the experimental, speculative living-architecture laboratory of **phi ARCHITECT** — exploring buildings as **homeostatic organisms** (*"bodies living in bodies"*) unfolded algorithmically from straightedge-and-compass geometric seeds.
+.. rubric:: Bodies Living in Bodies. Unfolded from Pure Geometry.
 
-Free from conventional framing lumber, sheet-metal ducts, and siloed construction trades, **Holonica** investigates how seven coupled physiological systems — **Skeleton, Skin, Lungs, Vessels, Metabolism, Nervous System, and Cavities** — can co-develop compositionally in holarchies, graduating mature breakthroughs back into real-world craft inside sibling `Fabrica <https://phiarchitect.github.io/fabrica/>`_.
+**Holonica** explores buildings from first principles as homeostatic holonic organisms - seven coupled organs unfolded via `geometor.com <https://geometor.com>`_ geometry, graduating proven breakthroughs to `Fabrica <https://phiarchitect.github.io/fabrica/>`_ under `phiarchitect.com <https://phiarchitect.com>`_.

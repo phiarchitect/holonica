@@ -3,6 +3,8 @@
 :type: log
 :categories: initialization
 :tags: init, holonica, living-architecture
+:card_image: _static/medallion.svg
+:excerpt: Established phiarchitect/holonica as the speculative living-architecture sibling paired with grounded craft studio Fabrica.
 
 ================================
 Initialize Holonica & Twin Split

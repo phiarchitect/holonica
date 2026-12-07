@@ -40,9 +40,19 @@ for _key in list(intersphinx_mapping.keys()):  # noqa: F405
 
 for _name, _url, _inv in (
     (
+        "phiarchitect",
+        "https://phiarchitect.com",
+        _WORKSPACE_ROOT / "phiarchitect.com" / "docs" / "objects.inv",
+    ),
+    (
         "fabrica",
         "https://phiarchitect.github.io/fabrica",
         _WORKSPACE_ROOT / "fabrica" / "docs" / "objects.inv",
+    ),
+    (
+        "geometor",
+        "https://geometor.com",
+        _PROJECTS_ROOT / "geometor" / "geometor.com" / "docs" / "objects.inv",
     ),
     (
         "engelbart",
@@ -69,8 +79,10 @@ html_baseurl = "https://phiarchitect.github.io/holonica/"
 html_base_url = "https://phiarchitect.github.io/holonica/"
 blog_baseurl = "https://phiarchitect.github.io/holonica/"
 html_static_path: list[str] = ["_static"]
+html_css_files = [*list(globals().get("html_css_files", [])), "css/image_lightbox.css"]
+html_js_files = [*list(globals().get("html_js_files", [])), "js/image_lightbox.js"]
 autoapi_add_toctree_entry = False
 napoleon_use_ivar = True
 if "intro.rst" not in exclude_patterns:  # noqa: F405
     exclude_patterns.append("intro.rst")  # noqa: F405
-suppress_warnings = ["autoapi.python_import_resolution", "toc.not_included"]
+suppress_warnings = ["autoapi.python_import_resolution"]

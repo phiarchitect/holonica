@@ -11,11 +11,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <link rel="canonical" href="https://phiarchitect.github.io/holonica/log/26.337-112700/" />
-  <meta name="description" content="Why Arthur Koestler’s concept of the Janus-faced holon, Open Hierarchical Systems, fixed canons with flexible strategies, and Herbert Simon’s watchmaker parable form the philosophical and…" />
+  <meta name="description" content="Why Arthur Koestler’s Janus-faced holon, fixed canons with flexible strategies, and Simon’s watchmaker parable anchor Holonica." />
   <meta property="og:site_name" content="phi ARCHITECT" />
   <meta property="og:type" content="article" />
   <meta property="og:title" content="Arthur Koestler &amp; the Janus-Faced Holon: Why Architecture Needs Life — Holonica • phi ARCHITECT" />
-  <meta property="og:description" content="Why Arthur Koestler’s concept of the Janus-faced holon, Open Hierarchical Systems, fixed canons with flexible strategies, and Herbert Simon’s watchmaker parable form the philosophical and…" />
+  <meta property="og:description" content="Why Arthur Koestler’s Janus-faced holon, fixed canons with flexible strategies, and Simon’s watchmaker parable anchor Holonica." />
   <meta property="og:url" content="https://phiarchitect.github.io/holonica/log/26.337-112700/" />
   <meta property="og:image" content="https://phiarchitect.github.io/holonica/_static/social/banner.png" />
   <meta property="og:image:type" content="image/png" />
@@ -24,7 +24,7 @@
   <meta property="og:image:alt" content="Holonica — phi ARCHITECT" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Arthur Koestler &amp; the Janus-Faced Holon: Why Architecture Needs Life — Holonica • phi ARCHITECT" />
-  <meta name="twitter:description" content="Why Arthur Koestler’s concept of the Janus-faced holon, Open Hierarchical Systems, fixed canons with flexible strategies, and Herbert Simon’s watchmaker parable form the philosophical and…" />
+  <meta name="twitter:description" content="Why Arthur Koestler’s Janus-faced holon, fixed canons with flexible strategies, and Simon’s watchmaker parable anchor Holonica." />
   <meta name="twitter:image" content="https://phiarchitect.github.io/holonica/_static/social/banner.png" />
   <meta name="twitter:image:alt" content="Holonica — phi ARCHITECT" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -34,6 +34,7 @@
   <link rel="stylesheet" type="text/css" href="../../_static/css/styles.css?v=b4642a73" />
   <link rel="stylesheet" type="text/css" href="../../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" type="text/css" href="../../_static/css/geometor-svg.css?v=3b7c6bb1" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/image_lightbox.css?v=36039985" />
   <link rel="stylesheet" href="../../_static/css/print.css" type="text/css" media="print" />
   <link rel="icon" href="../../_static/logo.png" />
 </head>
@@ -55,25 +56,19 @@
       <label for="nav-Header-toggle" >Header</label>
       <ul>
         <li>
-          <a href="../../about/index.html"  >About</a>
-        </li>
-        <li>
           <a href="../../anatomy/index.html"  >Anatomy</a>
         </li>
         <li>
           <a href="../../language/index.html"  >Language</a>
         </li>
         <li>
-          <a href="../../usage/index.html"  >Usage</a>
-        </li>
-        <li>
-          <a href="../../demos/index.html"  >Demos</a>
-        </li>
-        <li>
           <a href="../index.html" class="is-active" aria-selected="true" >Log</a>
         </li>
         <li>
           <a href="../../modules/index.html"  >Modules</a>
+        </li>
+        <li>
+          <a href="../../about/index.html"  >About</a>
         </li>
       </ul>
     </nav>
@@ -141,7 +136,7 @@
         <li><p><strong>Hora</strong> organized the same 1,000 parts into stable 10-part sub-assemblies, combined ten of those into larger modules, and joined ten modules into a finished watch. When interrupted, he lost at most a single small sub-assembly.</p></li>
         </ul>
         <p>Conventional architectural drafting and GUI-bound BIM frequently behave like <strong>Tempus</strong>. Geometry, structure, ductwork, plumbing chases, daylighting, and control wiring are manually coordinated inside one fragile master file; shifting a roofline or moving a hillside retaining wall cascades into dozens of manual clashes across isolated trade sheets.</p>
-        <p><code class="docutils literal notranslate"><span class="pre">holonica</span></code> builds like <strong>Hora</strong>. Each <code class="xref py py-class docutils literal notranslate"><span class="pre">Holon</span></code> is a stable, self-verifying architectural sub-whole anchored to exact geometry and explicit flow ports. Changing a hillside slope or base radius does not shatter a hand-drawn model—each holon recomputes from shared geometric anchors and verifies its own physical invariants automatically.</p>
+        <p><code class="docutils literal notranslate"><span class="pre">holonica</span></code> builds like <strong>Hora</strong>. Each <a class="reference internal" href="../../modules/api/phiarchitect/holonica/holon/index.html#phiarchitect.holonica.holon.Holon" title="phiarchitect.holonica.holon.Holon"><code class="xref py py-class docutils literal notranslate"><span class="pre">Holon</span></code></a> is a stable, self-verifying architectural sub-whole anchored to exact geometry and explicit flow ports. Changing a hillside slope or base radius does not shatter a hand-drawn model—each holon recomputes from shared geometric anchors and verifies its own physical invariants automatically.</p>
         <p>—</p>
         </section>
         <section class="level-2" id="fixed-canons-flexible-strategies">
@@ -167,15 +162,15 @@
         <tbody>
         <tr class="row-even"><td><p><strong>Holon</strong></p></td>
         <td><p>Autonomous sub-whole &amp; dependent part</p></td>
-        <td><p>Recursive <code class="xref py py-class docutils literal notranslate"><span class="pre">Holon</span></code> tree with nested <code class="docutils literal notranslate"><span class="pre">children</span></code></p></td>
+        <td><p>Recursive <a class="reference internal" href="../../modules/api/phiarchitect/holonica/holon/index.html#phiarchitect.holonica.holon.Holon" title="phiarchitect.holonica.holon.Holon"><code class="xref py py-class docutils literal notranslate"><span class="pre">Holon</span></code></a> tree with nested <code class="docutils literal notranslate"><span class="pre">children</span></code></p></td>
         </tr>
         <tr class="row-odd"><td><p><strong>Janus Boundary</strong></p></td>
         <td><p>Inward integrity + outward coupling</p></td>
-        <td><p>Typed <code class="xref py py-class docutils literal notranslate"><span class="pre">FlowPort</span></code> interfaces (<code class="docutils literal notranslate"><span class="pre">inflow</span></code>, <code class="docutils literal notranslate"><span class="pre">outflow</span></code>, <code class="docutils literal notranslate"><span class="pre">bidirectional</span></code>)</p></td>
+        <td><p>Typed <a class="reference internal" href="../../modules/api/phiarchitect/holonica/holon/index.html#phiarchitect.holonica.holon.FlowPort" title="phiarchitect.holonica.holon.FlowPort"><code class="xref py py-class docutils literal notranslate"><span class="pre">FlowPort</span></code></a> interfaces (<code class="docutils literal notranslate"><span class="pre">inflow</span></code>, <code class="docutils literal notranslate"><span class="pre">outflow</span></code>, <code class="docutils literal notranslate"><span class="pre">bidirectional</span></code>)</p></td>
         </tr>
         <tr class="row-even"><td><p><strong>Fixed Canons</strong></p></td>
         <td><p>Invariant laws governing viability</p></td>
-        <td><p>Exact <code class="docutils literal notranslate"><span class="pre">Fraction</span></code> <code class="xref py py-class docutils literal notranslate"><span class="pre">GeometricAnchor</span></code> coordinates &amp; <code class="docutils literal notranslate"><span class="pre">validate_gravity_drains()</span></code></p></td>
+        <td><p>Exact <code class="docutils literal notranslate"><span class="pre">Fraction</span></code> <a class="reference internal" href="../../modules/api/phiarchitect/holonica/holon/index.html#phiarchitect.holonica.holon.GeometricAnchor" title="phiarchitect.holonica.holon.GeometricAnchor"><code class="xref py py-class docutils literal notranslate"><span class="pre">GeometricAnchor</span></code></a> coordinates &amp; <code class="docutils literal notranslate"><span class="pre">validate_gravity_drains()</span></code></p></td>
         </tr>
         <tr class="row-odd"><td><p><strong>Flexible Strategies</strong></p></td>
         <td><p>Local adaptation to environment</p></td>
@@ -183,7 +178,7 @@
         </tr>
         <tr class="row-even"><td><p><strong>Homeostatic Equilibrium</strong></p></td>
         <td><p>Stable internal environment for life</p></td>
-        <td><p><code class="xref py py-class docutils literal notranslate"><span class="pre">HomeostaticEnvelope</span></code> &amp; seven-organ <code class="docutils literal notranslate"><span class="pre">audit()</span></code> completeness check</p></td>
+        <td><p><a class="reference internal" href="../../modules/api/phiarchitect/holonica/anatomy/index.html#phiarchitect.holonica.anatomy.HomeostaticEnvelope" title="phiarchitect.holonica.anatomy.HomeostaticEnvelope"><code class="xref py py-class docutils literal notranslate"><span class="pre">HomeostaticEnvelope</span></code></a> &amp; seven-organ <code class="docutils literal notranslate"><span class="pre">audit()</span></code> completeness check</p></td>
         </tr>
         </tbody>
         </table>
@@ -294,7 +289,9 @@
     <aside class="aside-types">
       <h3>Types</h3>
       <ul>
+        <li><a href="../../types/concept.html">concept</a></li>
         <li><a href="../../types/log.html">log</a></li>
+        <li><a href="../../types/organ.html">organ</a></li>
         <li><a href="../../types/project.html">project</a></li>
       </ul>
     </aside>
@@ -302,6 +299,8 @@
   <footer>
     <div class="footer-nav">
       <ul>
+        <li><a href="../../usage/index.html"  >Usage</a></li>
+        <li><a href="../../demos/index.html"  >Demos</a></li>
         <li><a href="../../glossary.html"  >Glossary</a></li>
         <li><a href="../../connect.html"  >Connect</a></li>
         <li><a href="../../todos/index.html"  >Todos</a></li>
@@ -329,6 +328,7 @@
   <script src="../../_static/js/geometor_interactive.js?v=171809dd"></script>
   <script src="../../_static/js/margin_notes.js?v=b3cd3304"></script>
   <script src="../../_static/js/book_outline.js?v=aca1ae7c"></script>
+  <script src="../../_static/js/image_lightbox.js?v=98fe3fd5"></script>
   <script src="../../_static/js/search_highlight.js"></script>
 
 </body>

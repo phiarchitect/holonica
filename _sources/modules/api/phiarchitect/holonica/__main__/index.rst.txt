@@ -1,0 +1,11 @@
+phiarchitect.holonica.__main__
+==============================
+
+.. py:module:: phiarchitect.holonica.__main__
+
+.. autoapi-nested-parse::
+
+   Package entry point for ``python -m phiarchitect.holonica``.
+
+
+

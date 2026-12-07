@@ -1,11 +1,16 @@
-:navigation: header
-:order: 20
+:navigation: footer
+:order: 10
+:nav_title: Usage
+:excerpt: Python 3.13 CLI commands and verification gates to inspect the seven-organ atlas, lexicon, and exact-rational hillside seed unfolding.
+:card_image: _static/diagrams/hillside_unfold.svg
 
 =====
 Usage
 =====
 
-Explore the seven-organ atlas, unfold an exact-rational hillside seed organism, or audit its physiological completeness and gravity drainage invariants on Python 3.13:
+.. rubric:: Unfold a Seed. Audit Every Organ.
+
+Run the CLI and verification gates on Python 3.13:
 
 .. code-block:: bash
 

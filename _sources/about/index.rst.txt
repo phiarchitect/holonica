@@ -1,52 +1,56 @@
 :navigation: header
-:order: 10
+:order: 50
+:nav_title: About
+:excerpt: Why buildings should co-develop like homeostatic organisms - Koestler's holons, exact rational unfolding, and the Graduation Bridge to Fabrica.
+:card_image: _static/medallion.svg
 
 =====
 About
 =====
 
-.. rubric:: Bodies Living in Bodies — Homeostatic, Holarchic & Algorithmic Living Architecture
+.. rubric:: Bodies Living in Bodies - Co-Developed Organ Systems, Never Retrofitted Boxes
 
-Why Holonica Exists
--------------------
+Four First Principles
+---------------------
 
-Buildings have quietly been growing organs for more than a century: plumbing loops, conditioned air, power spines, and sensor networks. Yet conventional construction still draws static boxes first and stuffs mechanical systems into ceilings and chases afterward — guaranteeing clashes, thermal leaks, and brittle maintenance.
+**Homeostasis First.**
+   A building is an artificial living body maintaining steady warmth, fresh air, light, moisture, and calm for human bodies inside it.
 
-In biology, skeletons, arteries, airways, skin, and nerves **co-develop** from one embryonic geometry. ``phiarchitect/holonica`` is a speculative, sci-fi-inflected laboratory dedicated to exploring what happens when we design architecture that way from first principles:
+**Holarchic Composition.**
+   Every unit is a Janus-faced :class:`~phiarchitect.holonica.holon.Holon` - self-regulating inward while coupling outward across typed ``FlowPort`` boundaries.
 
-1. **Bodies Living in Bodies**: A building is an artificial body whose primary physiological task is **homeostasis** — sustaining temperature, fresh air, moisture, daylight, acoustics, and sanitation for the human bodies living inside it.
-2. **Holarchic Composition**: Borrowing Arthur Koestler's *holon*, every room, core, shell, pavilion, or cluster is simultaneously a complete self-regulating whole and a part of a larger whole, coupled through typed ``FlowPort`` boundaries (fluids, air, energy, telemetry, structural force).
-3. **Algorithmic Straightedge-and-Compass Unfolding**: Rather than sculpting arbitrary floating-point blobs, organisms unfold from exact constructive geometry (``fractions.Fraction`` and ``geometor`` symbolic DAGs) so structural load paths, gravity drainage slopes, daylight scoops, and service trunks remain mathematically locked together.
-4. **Engelbart's Neo-Whorfian Horizon**: Following Douglas Engelbart's 1962 framework (``[2c4b]``–``[2c4g]``, ``[1a17]``), changing our external manipulation medium unlocks an architectural vocabulary that was too complex to draft manually on paper.
+**Straightedge-and-Compass Unfolding.**
+   Exact rational and symbolic seeds (``fractions.Fraction`` and `geometor.com <https://geometor.com>`_) lock structure, apertures, and gravity slopes together before extrusion.
 
-The Twin-Venture Split
-----------------------
+**Neo-Whorfian Language.**
+   Changing the manipulation medium unlocks a sharper vocabulary (Engelbart ``[2c4b]``-``[2c4g]``) that transcends flat CAD layers and trade silos.
 
-``holonica`` is deliberately liberated from standard construction constraints so it can push ideas to their logical frontier, while partnering with its grounded sibling `phiarchitect/fabrica <https://github.com/phiarchitect/fabrica>`_:
+The Twin-Anchor Split
+---------------------
 
 .. list-table::
    :header-rows: 1
    :widths: 22 39 39
 
    * - Dimension
-     - **Holonica** *(This Repository)*
-     - **Fabrica** *(Grounded Sibling)*
-   * - **Orientation**
-     - Speculative, first-principles living architecture & sci-fi habitats.
-     - Real-world AI architecture for today's trades, codes, and delivery.
+     - **Holonica** *(Speculative)*
+     - **Fabrica** *(Instrumental)*
+   * - **Focus**
+     - First-principles living architecture unconstrained by trade silos.
+     - Permittable, buildable craft for today's delivery pipelines.
    * - **Ontology**
-     - Seven homeostatic organ systems, holons, flow ports, morphogenesis.
-     - Standard CSI trade divisions, building codes, BIM/IFC classes.
-   * - **Primary Toolchain**
-     - Exact rational/symbolic unfolding (``geometor``), flow/homeostasis audits.
-     - IngeTrazo BIM/IFC, FreeCAD (``phi-WORKS/maker``), PHOTON Publish & Studio.
-   * - **Exchange**
-     - Explores freely without code/trade constraints; seeds breakthroughs.
-     - Receives mature systems across the **Graduation Bridge**.
+     - Seven homeostatic organ systems, holons, flow ports.
+     - CSI trades, codes, 8-activity layers, BIM/IFC classes.
+   * - **Toolchain**
+     - Exact rational/symbolic unfolding (`geometor.com <https://geometor.com>`_).
+     - IngeTrazo BIM/IFC, FreeCAD (`phi-WORKS/maker`), Publish & Studio.
+   * - **Bridge**
+     - Explores freely and seeds breakthroughs.
+     - Receives proven methods across the **Graduation Bridge**.
 
-Repository Architecture
------------------------
+Portal Lineage
+--------------
 
-- **Python Package**: ``src/phiarchitect/holonica/`` (Python 3.13)
-- **Physiological Atlas & Docs**: ``docsrc/`` compiled by ``photon-platform/publish``
-- **Verification**: ``tests/`` (``pytest`` + ``ruff``) and ``demos/demo.py``
+- **Studio Portal**: `phiarchitect.com <https://phiarchitect.com>`_
+- **Instrumental Sibling**: `Fabrica <https://phiarchitect.github.io/fabrica/>`_
+- **Geometric Engine**: `geometor.com <https://geometor.com>`_

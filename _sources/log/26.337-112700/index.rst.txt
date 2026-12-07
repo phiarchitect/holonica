@@ -1,9 +1,11 @@
 :type: log
 :date: 26.337-112700
 :author: phi ARCHITECT
+:featured: 1
 :categories: foundations, systems-theory
 :tags: arthur-koestler, holon, holarchy, janus-effect, living-architecture, morphogenesis
-:excerpt: Why Arthur Koestler's concept of the Janus-faced holon, Open Hierarchical Systems, fixed canons with flexible strategies, and Herbert Simon's watchmaker parable form the philosophical and architectural spine of Holonica.
+:card_image: _static/diagrams/janus_holarchy.svg
+:excerpt: Why Arthur Koestler's Janus-faced holon, fixed canons with flexible strategies, and Simon's watchmaker parable anchor Holonica.
 
 .. _koestler-holon-foundations:
 

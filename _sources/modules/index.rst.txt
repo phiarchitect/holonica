@@ -1,5 +1,5 @@
-:navigation: header
-:order: 40
+:navigation: footer
+:order: 60
 :nav_title: Modules
 :excerpt: Complete Python 3.13 API reference for phiarchitect.holonica - seven-organ atlas, recursive Holon primitives, living lexicon, and exact-rational unfolding.
 :card_image: _static/diagrams/section_modules.svg

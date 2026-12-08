@@ -1,5 +1,5 @@
 :navigation: header
-:order: 50
+:order: 40
 :nav_title: About
 :excerpt: Why buildings should co-develop like homeostatic organisms - Koestler's holons, exact rational unfolding, and the Graduation Bridge to Fabrica.
 :card_image: _static/medallion.svg
